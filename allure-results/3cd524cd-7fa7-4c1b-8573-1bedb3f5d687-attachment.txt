@@ -1,0 +1,6 @@
+Error running orders: locator.fill: Target page, context or browser has been closed
+Call log:
+  - waiting for getByRole('textbox', { name: 'Email' })
+    - waiting for "https://testautoapp.myshopify.com/checkouts/sessions/clone?_r=AQABGWBR89C7_4imc0nbig2RUJRIrk9uybr5JFXSAnuxSbKOoC2H&locale=en-IN&source_type=cn&source_id=hWNHlfx274Julgv7YqPo2nUC&skip_fade_in=true&che…" navigation to finish...
+    - navigated to "https://testautoapp.myshopify.com/checkouts/cn/hWNHlfx274Julgv7YqPo2nUC/en-in?_r=AQABGWBR89C7_4imc0nbig2RUJRIrk9uybr5JFXSAnuxSbKOoC2H&ra=2&skip_fade_in=true"
+

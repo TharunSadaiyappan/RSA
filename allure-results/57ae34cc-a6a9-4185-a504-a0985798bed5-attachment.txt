@@ -1,0 +1,4 @@
+Error running orders: locator.click: Test ended.
+Call log:
+  - waiting for getByRole('link', { name: 'Shop products' })
+
