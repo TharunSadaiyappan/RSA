@@ -23,7 +23,7 @@ test('has title', async ({ browser }) => {
   await newPage.locator("#customer-email").fill("sadaiyappan3337@gmail.com");
   await newPage.locator("#phone").fill("9876543210");
   await newPage.locator("#confirm-booking").click();
-await newPage.locator("text=View My Bookings").click();
+  await newPage.locator("text=View My Bookings").click();
   await newPage.pause();
 
 });
